@@ -9,7 +9,13 @@
 ## **User can sign up or login **
 ## **After signup/login, in next page display all the users and details of user **
 ## **Provide options for update or delete user data **
+
+
 ## **3.Deploy your application on to Amazon instance and share the URL.**
+
+http://sample-env.7ufyt4wsvh.us-west-2.elasticbeanstalk.com/
+
+
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c1.PNG)
 
