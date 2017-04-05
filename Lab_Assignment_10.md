@@ -10,3 +10,35 @@
 ## **After signup/login, in next page display all the users and details of user **
 ## **Provide options for update or delete user data **
 ## **3.Deploy your application on to Amazon instance and share the URL.**
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c1.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c2.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c3.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c4.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c5.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c6.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture1.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture2.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture3.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture4.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture5.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture6.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture7.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture8.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture9.PNG)
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture10.PNG)
