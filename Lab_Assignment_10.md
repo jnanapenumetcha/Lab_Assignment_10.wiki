@@ -56,6 +56,8 @@ Below are the screenshots of the login,sign up and update pages.
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c4.PNG)
 
+![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c4_5.PNG)
+
 **After deploying the zip file in amazon aws, the following occurs**
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/c5.PNG)
