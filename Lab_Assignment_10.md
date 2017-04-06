@@ -14,6 +14,8 @@
 
 http://sample-env.7ufyt4wsvh.us-west-2.elasticbeanstalk.com/
 
+Below are the screenshots of the login,sign up and update pages. 
+
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_10/blob/master/LabAssignment10/Documentation/Capture1.PNG)
 
